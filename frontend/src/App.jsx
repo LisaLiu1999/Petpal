@@ -5,7 +5,7 @@ import Home from "./pages/Home";
 import Contact from "./pages/Contact";
 import Services from "./pages/Services";
 import Login from "./pages/Login";
-import Schedule from "./pages/schedule";
+import Schedule from "./pages/Schedule";
 import ScrollToTop from "./components/ScrollToTop";
 import MyBookings from "./pages/MyBookings";
 import AccountSettings from "./pages/AccountSettings";
